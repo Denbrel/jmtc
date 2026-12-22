@@ -1220,7 +1220,7 @@ function compact(){return window.innerWidth<=860||window.matchMedia("(any-pointe
       msg.textContent=$$(".ch-hint.seen").length===3?"Код собран. Нажмите «Открыть».":"Подсказок найдено: "+$$(".ch-hint.seen").length+" из 3."}
       dialog({title:h[0]+" — Блокнот",cls:"notepad",menu:'<div class="menu"><span>Файл</span><span>Правка</span><span>Формат</span><span>Вид</span></div>',bodyHtml:h[1]})});
   });
-  if(location.hostname!=="kulyatinakatya.github.io")$("#ch-xlsx").href="https://kulyatinakatya.github.io/jmtc/Шаблон_метаданных.xlsx";
+  if(location.hostname!=="denbrel.github.io")$("#ch-xlsx").href="https://denbrel.github.io/jmtc/Шаблон_метаданных.xlsx";
   $("#ch-xlsx").innerHTML=fileIcon("Шаблон_метаданных.xlsx",44)+'<span class="nm">Шаблон_метаданных.xlsx</span>';
   var ins=$$("#ch-code input"),code=$("#ch-code"),msg=$("#ch-msg"),center=$("#ch-center"),opened=false;
   ins.forEach(function(inp,i){
